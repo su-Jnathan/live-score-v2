@@ -1,6 +1,7 @@
 <?php
 // Calcul du classement : 3 points pour une victoire, 1 pour un nul, 0 pour une defaite.
 // Tri : points, puis difference de buts, puis nom de l'equipe.
+require_once __DIR__ . '/../src/Stockage.php';
 class Classement
 {
     public static function calculer(array $matchs): array
